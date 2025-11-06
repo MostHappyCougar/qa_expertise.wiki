@@ -1,1 +1,1 @@
-Контакты:mosthappycougar@gmail.com
+Контакты: mosthappycougar@gmail.com
